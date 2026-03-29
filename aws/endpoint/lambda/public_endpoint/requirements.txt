@@ -1,1 +1,1 @@
-sagemaker~=2.165.0
+sagemaker~=3.1.0
